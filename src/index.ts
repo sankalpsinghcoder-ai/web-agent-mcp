@@ -19,7 +19,8 @@ const server = new McpServer({
 });
 
 
-// --- BROWSER STATE
+// --- BROWSER STATE ---
+
 
 
 let browser: Browser | null = null;
